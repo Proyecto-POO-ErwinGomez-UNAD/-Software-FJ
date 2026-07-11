@@ -1,0 +1,106 @@
+[EVENTO] 2026-07-10 19:54:24.684627 - Documento validado correctamente
+[EVENTO] 2026-07-10 19:54:24.685334 - Finaliz� validaci�n de documento
+[EVENTO] 2026-07-10 19:54:24.686665 - Finaliz� intento de creaci�n de cliente
+[EVENTO] 2026-07-10 19:54:39.923821 - Documento validado correctamente
+[EVENTO] 2026-07-10 19:54:39.924348 - Finaliz� validaci�n de documento
+[EVENTO] 2026-07-10 19:54:39.924935 - Finaliz� intento de creaci�n de cliente
+[EVENTO] 2026-07-10 20:05:30.396887 - Documento validado correctamente
+[EVENTO] 2026-07-10 20:05:30.397416 - Finaliz� validaci�n de documento
+[EVENTO] 2026-07-10 20:05:30.398175 - Finaliz� intento de creaci�n de cliente
+[EVENTO] 2026-07-10 20:05:44.441370 - Documento validado correctamente
+[EVENTO] 2026-07-10 20:05:44.449798 - Finaliz� validaci�n de documento
+[EVENTO] 2026-07-10 20:05:44.450726 - Finaliz� intento de creaci�n de cliente
+[2026-07-10 20:14:04] EVENTO: Documento validado correctamente
+[2026-07-10 20:14:04] EVENTO: Finalizó validación de documento
+[2026-07-10 20:14:04] EVENTO: Cliente creado: Erwin
+[2026-07-10 20:14:04] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 20:14:04] EVENTO: Cliente creado correctamente
+[2026-07-10 20:14:04] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 20:14:04] EVENTO: Servicio creado: Servicio Básico
+[2026-07-10 20:14:04] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 20:14:04] EVENTO: Servicio creado correctamente
+[2026-07-10 20:14:04] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 20:14:04] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 20:14:04] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 20:14:04] EVENTO: Reserva confirmada para Erwin
+[2026-07-10 20:14:04] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 20:14:04] EVENTO: Reserva cancelada para Erwin
+[2026-07-10 20:14:40] EVENTO: Documento validado correctamente
+[2026-07-10 20:14:40] EVENTO: Finalizó validación de documento
+[2026-07-10 20:14:40] EVENTO: Cliente creado: Erwin
+[2026-07-10 20:14:40] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 20:14:40] EVENTO: Cliente creado correctamente
+[2026-07-10 20:14:40] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 20:14:40] EVENTO: Servicio creado: Servicio Básico
+[2026-07-10 20:14:40] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 20:14:40] EVENTO: Servicio creado correctamente
+[2026-07-10 20:14:40] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 20:14:40] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 20:14:40] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 20:14:40] EVENTO: Reserva confirmada para Erwin
+[2026-07-10 20:14:40] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 20:14:40] EVENTO: Reserva cancelada para Erwin
+[2026-07-10 23:24:32] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:24:52] EVENTO: Finalizó validación de documento
+[2026-07-10 23:24:52] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:25:12] EVENTO: Documento validado correctamente
+[2026-07-10 23:25:12] EVENTO: Finalizó validación de documento
+[2026-07-10 23:25:12] EVENTO: Cliente creado: erwin
+[2026-07-10 23:25:12] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:26:56] EVENTO: Documento validado correctamente
+[2026-07-10 23:26:56] EVENTO: Finalizó validación de documento
+[2026-07-10 23:26:56] EVENTO: Cliente creado: erwin
+[2026-07-10 23:26:56] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:27:09] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 23:27:09] EVENTO: Servicio creado: Sala de reuniones
+[2026-07-10 23:27:09] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 23:27:09] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 23:27:09] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 23:27:09] EVENTO: Reserva confirmada para erwin
+[2026-07-10 23:27:09] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 23:27:09] EVENTO: Reserva cancelada para erwin
+[2026-07-10 23:28:00] EVENTO: Documento validado correctamente
+[2026-07-10 23:28:00] EVENTO: Finalizó validación de documento
+[2026-07-10 23:28:00] EVENTO: Cliente creado: erwin
+[2026-07-10 23:28:00] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:28:26] EVENTO: Documento validado correctamente
+[2026-07-10 23:28:26] EVENTO: Finalizó validación de documento
+[2026-07-10 23:28:26] EVENTO: Cliente creado: maria
+[2026-07-10 23:28:26] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:28:34] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 23:28:34] EVENTO: Servicio creado: Sala de reuniones
+[2026-07-10 23:28:34] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 23:28:34] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 23:28:34] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 23:28:34] EVENTO: Reserva confirmada para erwin
+[2026-07-10 23:28:34] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 23:28:34] EVENTO: Reserva cancelada para erwin
+[2026-07-10 23:28:34] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 23:28:34] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 23:28:34] EVENTO: Reserva confirmada para maria
+[2026-07-10 23:28:34] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 23:28:34] EVENTO: Reserva cancelada para maria
+[2026-07-10 23:32:08] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 23:32:08] EVENTO: Servicio creado: Sala de reuniones
+[2026-07-10 23:32:08] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 23:32:40] EVENTO: Documento validado correctamente
+[2026-07-10 23:32:40] EVENTO: Finalizó validación de documento
+[2026-07-10 23:32:40] EVENTO: Cliente creado: erwin
+[2026-07-10 23:32:40] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:32:40] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 23:32:40] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 23:32:40] EVENTO: Reserva confirmada para erwin
+[2026-07-10 23:32:40] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 23:32:40] EVENTO: Reserva cancelada para erwin
+[2026-07-10 23:36:13] EVENTO: Documento validado correctamente
+[2026-07-10 23:36:13] EVENTO: Finalizó validación de documento
+[2026-07-10 23:36:13] EVENTO: Cliente creado: erwin
+[2026-07-10 23:36:13] EVENTO: Finalizó intento de creación de cliente
+[2026-07-10 23:36:21] EVENTO: Finalizó cálculo de costo con ZeroDivisionError
+[2026-07-10 23:36:21] EVENTO: Servicio creado: Equipo tecnológico
+[2026-07-10 23:36:21] EVENTO: Finalizó intento de creación de servicio
+[2026-07-10 23:36:21] EVENTO: Finalizó prueba de IndexError
+[2026-07-10 23:36:21] EVENTO: Finalizó prueba de FileNotFoundError
+[2026-07-10 23:36:21] EVENTO: Reserva confirmada para erwin
+[2026-07-10 23:36:21] EVENTO: Finalizó intento de confirmación de reserva
+[2026-07-10 23:36:21] EVENTO: Reserva cancelada para erwin

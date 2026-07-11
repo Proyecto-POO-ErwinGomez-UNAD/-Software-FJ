@@ -1,0 +1,29 @@
+[ERROR] 2026-07-10 19:54:24.686054 - Error al crear cliente: 'Cliente' object has no attribute 'prueba_nombre'
+[ERROR] 2026-07-10 19:54:39.924685 - Error al crear cliente: 'Cliente' object has no attribute 'prueba_nombre'
+[ERROR] 2026-07-10 20:05:30.397810 - Error al crear cliente: 'Cliente' object has no attribute 'prueba_nombre'
+[ERROR] 2026-07-10 20:05:44.450315 - Error al crear cliente: 'Cliente' object has no attribute 'prueba_nombre'
+[2026-07-10 20:14:04] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 20:14:04] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 20:14:04] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 20:14:04] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 20:14:40] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 20:14:40] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 20:14:40] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 20:14:40] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 23:24:32] ERROR: Error al crear cliente: Email inválido
+[2026-07-10 23:24:52] ERROR: Documento inválido: no se puede convertir a entero
+[2026-07-10 23:24:52] ERROR: Error al crear cliente: El documento debe ser numérico
+[2026-07-10 23:27:09] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 23:27:09] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 23:27:09] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 23:28:34] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 23:28:34] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 23:28:34] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 23:28:34] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 23:28:34] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 23:32:08] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 23:32:40] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 23:32:40] ERROR: Archivo no encontrado en prueba de Reserva
+[2026-07-10 23:36:21] ERROR: Intento de dividir entre cero en cálculo de costo
+[2026-07-10 23:36:21] ERROR: Índice fuera de rango en prueba de reserva
+[2026-07-10 23:36:21] ERROR: Archivo no encontrado en prueba de Reserva
