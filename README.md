@@ -21,6 +21,7 @@ Sin parámetros, Con impuesto (float), Con impuesto + descuento (tuple)
 
 También se agregaron métodos de prueba para excepciones internas:
 ZeroDivisionError
+
  4. Clases hijas de la clase servicio. Cada una hereda de Servicio y define su propia descripción:
 Sala
 Equipo
@@ -167,7 +168,7 @@ registra evento
  8. se ejecuta reserva.cancelar()
 
  9. se muestran todos los datos, para luego preguntar si se desea seguir diligenciando mas clientes, si si entoces sigue hasta que llegue a 10, si no entonces se para el programa, y se guarda en los logs
- 
+
  10. fin del programa
 
 
